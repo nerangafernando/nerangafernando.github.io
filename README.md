@@ -282,13 +282,19 @@ I am currently the academic advisor for two students at Knox College. I have als
 
 1. Upasana Aryal (current student)\
 Research Topic: Reversed Dickson polynomials and differential equations
-2. Sy Quoc Uy Vo (Herry) (current student)\
+2. Prashanna Khatiwada (current student)\
+Research Topic: Diophantine tuples
+3. Nghiem Pham (current student)\
+Research Topic: Lucas polynomials
+4. Hung Nguyen (current student)\
+Research Topic: Matrices and quandle rings
+5. Sy Quoc Uy Vo (Herry) (current student)\
 Research Topic: Classifying self-reciprocal polynomials from Dickson polynomials
-3. Tan Le\
+6. Tan Le\
 Research Topic: Analyzing the distributions of value sets of reversed Dickson polynomials
-4. Aaditya Trivedee \
+7. Aaditya Trivedee \
 Research Topic: Intergenerational mobility 
-5. Tam Nguyen (Katie)\
+8. Tam Nguyen (Katie)\
 Research Topic: Foxes vs Rabbits in Illinois - a predator-prey model 
 
 
