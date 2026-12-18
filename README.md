@@ -298,8 +298,7 @@ Research Topic: Intergenerational mobility
 Research Topic: Foxes vs Rabbits in Illinois - a predator-prey model 
 
 
-<b> Dissemination of Results:</b> Tan Le, Herry Vo and Katie Nguyen presented their research
-results at an undergraduate mathematics conference at Rose-Hulman Institute of Technology in Terre Haute, Indiana on March 28, 2026.
+<b> Dissemination of Results:</b> Tan Le, Herry Vo, and Katie Nguyen presented their research results at an undergraduate mathematics conference at Rose-Hulman Institute of Technology in Terre Haute, Indiana on March 28, 2026. Upasana Aryal and Herry Vo presented their research results at an annual undergraduate math conference at Smith College on September 26, 2026. They will also be presenting their research findings at the Joint Mathematics Meetings which will be held in Chicago in January 2027. 
               
       
 ### College of the Holy Cross, Worcester 
