@@ -96,50 +96,52 @@ Haoming Wu<sup>&#42;</sup> (College of the Holy Cross, USA)
 ## Talks
 
 1. <b> Permutation polynomials, local permutation polynomials, and polynomial g_{n,q}</b>, 17th International Conference on Finite Fields and their Applications Fq17, June 14 - 18, 2027, University College Dublin, Ireland. (abstract to be submitted)
-2. <code style="color: blue"> (invited) </code> <b> Permutation polynomials over finite fields, their applications, and undergraduate research projects </b>, Faculty Seminar, Knox College, November 13, 2026.
-3. <code style="color: blue"> (invited) </code> <b> Zero divisor graphs of quandle rings </b>, Special Session on Algebraic Methods in Graph Theory and Applications, Joint Mathematics Meetings, Chicago, January 12 - 15, 2027. 
-4. <code style="color: blue"> (invited) </code> <b> Quandle rings and their applications in coding theory </b>, Special Session on Coding Theory and Applications, AMS Sectional Meeting, University of Minnesota Duluth, MN, October 24-25, 2026.
-5. <b> Connected Shelves </b>, Contributed Paper Session I, AMS Sectional Meeting, University of Minnesota Duluth, MN, October 24-25, 2026.
-6. <b> Answers to Open Questions on Quandles and Quandle Rings, and an Introduction to Zero-Divisor Graphs of Quandle Rings</b>, Special Session on Knots and Braids, AMS Sectional Meeting, George Washington University, Washington D.C., October 2 - 3. 
-7. <b> Zero-divisor Graphs of Quandle Rings </b>, Midwest Combinatorics and Graph Theory Conference at Miami University, Oxford, Ohio, September 18 - 19.
-8. <b> Contributions to the family of reversed Dickson polynomials </b>, Combinatorial and Additive Number Theory (CANT 2026) Conference, New York Number Theory Seminar, July 13 - July 17, 2026. <a href="https://www.youtube.com/watch?v=H-lUjZxcCnc">Video</a>
-9. <b> Reversed Dickson polynomnials over fintie fields </b>, International Workshop on the Arithmetic of Finite Fields WAIFI 2026, Santander, Spain. June 3 - 5, 2026.
-10. <b> Quandle rings and their applications in coding theory </b>, International Workshop on the Arithmetic of Finite Fields WAIFI 2026, Santander, Spain. June 3 - 5, 2026.
-11. <b> Permutation polynomials and local permutation polynomials over finite fields defined by functional equations </b>, Special Session on Finite Fields and Their Applications, AMS Sectional Meeting, Boston College, MA, March 28 - 29, 2026.
-12. <code style="color: blue"> (invited) </code> <b> Quandle rings and open problems for undergraduate students </b>, Mathematics Seminar, Department of Mathematics, State University of New York at Oswego, March 3, 2026.
-13. <code style="color: blue"> (invited) </code> <b> Permutation polynomials and reversed Dickson polynomials </b>, Mathematics Seminar, Department of Mathematics, State University of New York at Oswego, October 14, 2025
-14. <b> Idempotents in quandle rings </b>, Special Session on Nonassociative Algebraic Structures, AMS Sectional Meeting, University of Denver, Denver, CO, August 23 - 24, 2025. 
-15. <code style="color: blue"> (invited) </code> <b> Reversed Dickson polynomials over finite fields </b>, Special Session on Number theory at Primarily Undergraduate Institutions, AMS Sectional Meeting, California Polytechnic, San Luis Obispo, CA, May 3 - 4, 2025.
-16. <b> Permutation polynomials and reversed Dickson polynomials </b>, Rose-Hulman Institute of Technology, Terre Haute, IN, April 25, 2025. 
-17. <b> Idempotents and tripotents in quandle rings </b>, Knots in Washington, George Washington University, December 6 - 8, 2024.
-18. <code style="color: blue"> (invited) </code> <b> Idempotents and tripotents in Quandle Rings </b>, Scientific Session on Finite Fields and Their Applications, Canadian Mathematical Society Winter Meeting 2024, Vancouver, Canada, November 29 - December 2, 2024.
-19. <b> Idempotents in quandle rings </b>, Special Session on Invariants of Knots, Links, and Low-dimensional Manifolds, AMS Sectional Meeting, University of Albany, Albany, New York, NY, October 19 - 20, 2024.
-20. <b> Quandles, racks and shelves </b>, Clavius Group Meeting, College of the Holy Cross, Worcester, MA, June 22, 2023.
-21. <b> Reversed Dickson polynomials of the (k+1)-th kind over fintie fields </b>, Clavius Group Meeting, College of the Holy Cross, Worcester, MA, June 20, 2023. 
-22. <b> Reversed Dickson polynomials of the (k+1)-th kind over fintie fields </b>, Scientific Session on Finite Fields and Their Applications, Canadian Mathematical Society Summer Meeting 2023, Ottawa, Canada, June 4, 2023. 
-23. <b> Classification of connected shelves and their applications to positive knots </b>, Claremont Topology Seminar, Claremont Center for the Mathematical Sciences, Claremont, CA, March 7, 2023. 
-24. <code style="color: blue"> (invited) </code> <b> Knots, quandles and shelves </b>, Discrete Mathematics Seminar, Worcester Polytechnic University, Worcester, MA, February 20, 2022. 
-25. <code style="color: blue"> (invited) </code> <b> Quandles, racks and shelves and their applications to positive knots </b>, Purdue University, West Lafayette, IN, February 7, 2023. 
-26. <b> Quandles, racks and shelves </b>, School of Mathematics and Statistics, Carleton University, Ottawa, Canada, October 14, 2022.
-27. <code style="color: blue">(invited)</code> <b> Self-reciprocal polynomials and reversed Dickson polynomials </b>, Mathematics Colloquium, University of South Florida, Tampa, FL, March 11, 2022.
-28. <b> Self-reciprocal polynomials arising from reversed Dickson polynomials </b>, College of the Holy Cross, Worcester, MA, February 9, 2022. 
-29. <b> Permutation polynomials over finite fields </b>, College of the Holy Cross, Worcester, MA, November 3, 2021. 
-30. <b> Sel-reciprocal polynomials and reversed Dickson polynomials </b>, Rose-Hulman Institute of Technology, Terre Haute, IN, May 6, 2021. 
-31. . <b> Self-reciprocal polynomials and Zumkeller numbers </b>, Amherst College, Amherst, MA, March 4, 2019. 
-32. <b> Fibonacci permutation polynomials </b>, Math Club, California State University, Northridge, CA, March, March 9, 2018.
-33. <b> Reversed Dickson permutation polynomials </b>, Algebra, Number Theory, and Discrete Mathematics Seminar, California State University, Northridge, CA, March 7, 2018. 
-34. <b> Reversed Dickson permutation polynomials over finite fields </b>, Algebra, Number Theory, and Combinatorics Seminar, Claremont Center for the Mathematical Sciences, Claremont, CA, March 6, 2018.
-35. <b> Self-reciprocal polynomials arising from reversed Dickson polynomials </b>, Special Session on Polynomials in Enumerative, Algebraic, and Geometric Combinatorics, AMS Sectional Meeting, State University of New York at Buffalo, Buffalo, NY, September 16 - 17, 2017. 
-36. <b> Reversed Dickson polynomials of the (k+1)-th kind over finite fields, II </b>, Special Session on Numbers, Functions, Transcendence, and Geometry, AMS Sectional Meeting, University of North Texas, Denton, TX, September 9 - 10, 2017.  
-37. <code style="color: blue">(invited)</code> <b> Reversed Dickson polynomials of the (k+1)-th kind over finite fields </b>, Special Session on Finite Fields and their Applications, AMS Sectional Meeting, Hunter College, CUNY, New York, NY, May 6 - 7, 2017. 
-38. <b> A generalization of the reversed Dickson polynomials over finite fields </b>, Discrete Mathematics Seminar, University of South Florida, March 6, 2017. 
-39. <code style="color: blue">(invited)</code> <b> Permutation polynomials, self-reciprocal polynomials, and their role in coding theory </b>, Northeastern University, December 1, 2016. (Chalkboard presentation)
-40. <code style="color: blue">(invited)</code> <b> Reversed Dickson polynomials of the third kind </b>, 47th Southeastern International Conference on Combinatorics, Graph Theory & Computing, March 7-11, 2016. 
-41. <code style="color: blue">(invited)</code> <b> From r-linearized polynomial equations to r<sup>m</sup>-linearized polynomial equations </b>, Fq12: The 12th International Conference on Finite Fields and Their Applications, Saratoga Springs, NY, July 13-17, 2015. 
-42. <b> New classes of permutation polynomials over finite fields defined by functional equations </b>, Joint Mathematics Meeting , San Diego, Jan 9 - 12, 2013. 
-43. <b> A New Approach to Permutation Polynomials over Finite Fields </b>, Discrete Mathematics Seminar, University of South Florida, November 19, 2012.
-44. <code style="color: blue">(invited)</code> <b> Permutation Polynomials over Finite Fields defined by functional equations </b>, AMS Sectional Meeting, University of South Florida , March 10-11, 2012. 
-45. <b> A Matrix form of the Jacobi-Trudi Identity </b>, Discrete Mathematics Seminar, University of South Florida, February 8, 2010.
+2. <b> Constructing codes from quandle rings </b>, 17th International Conference on Finite Fields and their Applications Fq17, June 14 - 18, 2027, University College Dublin, Ireland. (abstract to be submitted)
+3. <b> Quandle rings and codes </b>, Applied Algebra Days, University of South Florida, February 25 - 26, 2027. 
+4. <code style="color: blue"> (invited) </code> <b> Permutation polynomials over finite fields, their applications, and undergraduate research projects </b>, Faculty Seminar, Knox College, November 13, 2026.
+5. <code style="color: blue"> (invited) </code> <b> Zero divisor graphs of quandle rings </b>, Special Session on Algebraic Methods in Graph Theory and Applications, Joint Mathematics Meetings, Chicago, January 12 - 15, 2027. 
+6. <code style="color: blue"> (invited) </code> <b> Quandle rings and their applications in coding theory </b>, Special Session on Coding Theory and Applications, AMS Sectional Meeting, University of Minnesota Duluth, MN, October 24-25, 2026.
+7. <b> Connected Shelves </b>, Contributed Paper Session I, AMS Sectional Meeting, University of Minnesota Duluth, MN, October 24-25, 2026.
+8. <b> Answers to Open Questions on Quandles and Quandle Rings, and an Introduction to Zero-Divisor Graphs of Quandle Rings</b>, Special Session on Knots and Braids, AMS Sectional Meeting, George Washington University, Washington D.C., October 2 - 3. 
+9. <b> Zero-divisor Graphs of Quandle Rings </b>, Midwest Combinatorics and Graph Theory Conference at Miami University, Oxford, Ohio, September 18 - 19.
+10. <b> Contributions to the family of reversed Dickson polynomials </b>, Combinatorial and Additive Number Theory (CANT 2026) Conference, New York Number Theory Seminar, July 13 - July 17, 2026. <a href="https://www.youtube.com/watch?v=H-lUjZxcCnc">Video</a>
+11. <b> Reversed Dickson polynomnials over fintie fields </b>, International Workshop on the Arithmetic of Finite Fields WAIFI 2026, Santander, Spain. June 3 - 5, 2026.
+12. <b> Quandle rings and their applications in coding theory </b>, International Workshop on the Arithmetic of Finite Fields WAIFI 2026, Santander, Spain. June 3 - 5, 2026.
+13. <b> Permutation polynomials and local permutation polynomials over finite fields defined by functional equations </b>, Special Session on Finite Fields and Their Applications, AMS Sectional Meeting, Boston College, MA, March 28 - 29, 2026.
+14. <code style="color: blue"> (invited) </code> <b> Quandle rings and open problems for undergraduate students </b>, Mathematics Seminar, Department of Mathematics, State University of New York at Oswego, March 3, 2026.
+15. <code style="color: blue"> (invited) </code> <b> Permutation polynomials and reversed Dickson polynomials </b>, Mathematics Seminar, Department of Mathematics, State University of New York at Oswego, October 14, 2025
+16. <b> Idempotents in quandle rings </b>, Special Session on Nonassociative Algebraic Structures, AMS Sectional Meeting, University of Denver, Denver, CO, August 23 - 24, 2025. 
+17. <code style="color: blue"> (invited) </code> <b> Reversed Dickson polynomials over finite fields </b>, Special Session on Number theory at Primarily Undergraduate Institutions, AMS Sectional Meeting, California Polytechnic, San Luis Obispo, CA, May 3 - 4, 2025.
+18. <b> Permutation polynomials and reversed Dickson polynomials </b>, Rose-Hulman Institute of Technology, Terre Haute, IN, April 25, 2025. 
+19. <b> Idempotents and tripotents in quandle rings </b>, Knots in Washington, George Washington University, December 6 - 8, 2024.
+20. <code style="color: blue"> (invited) </code> <b> Idempotents and tripotents in Quandle Rings </b>, Scientific Session on Finite Fields and Their Applications, Canadian Mathematical Society Winter Meeting 2024, Vancouver, Canada, November 29 - December 2, 2024.
+21. <b> Idempotents in quandle rings </b>, Special Session on Invariants of Knots, Links, and Low-dimensional Manifolds, AMS Sectional Meeting, University of Albany, Albany, New York, NY, October 19 - 20, 2024.
+22. <b> Quandles, racks and shelves </b>, Clavius Group Meeting, College of the Holy Cross, Worcester, MA, June 22, 2023.
+23. <b> Reversed Dickson polynomials of the (k+1)-th kind over fintie fields </b>, Clavius Group Meeting, College of the Holy Cross, Worcester, MA, June 20, 2023. 
+24. <b> Reversed Dickson polynomials of the (k+1)-th kind over fintie fields </b>, Scientific Session on Finite Fields and Their Applications, Canadian Mathematical Society Summer Meeting 2023, Ottawa, Canada, June 4, 2023. 
+25. <b> Classification of connected shelves and their applications to positive knots </b>, Claremont Topology Seminar, Claremont Center for the Mathematical Sciences, Claremont, CA, March 7, 2023. 
+26. <code style="color: blue"> (invited) </code> <b> Knots, quandles and shelves </b>, Discrete Mathematics Seminar, Worcester Polytechnic University, Worcester, MA, February 20, 2022. 
+27. <code style="color: blue"> (invited) </code> <b> Quandles, racks and shelves and their applications to positive knots </b>, Purdue University, West Lafayette, IN, February 7, 2023. 
+28. <b> Quandles, racks and shelves </b>, School of Mathematics and Statistics, Carleton University, Ottawa, Canada, October 14, 2022.
+29. <code style="color: blue">(invited)</code> <b> Self-reciprocal polynomials and reversed Dickson polynomials </b>, Mathematics Colloquium, University of South Florida, Tampa, FL, March 11, 2022.
+30. <b> Self-reciprocal polynomials arising from reversed Dickson polynomials </b>, College of the Holy Cross, Worcester, MA, February 9, 2022. 
+31. <b> Permutation polynomials over finite fields </b>, College of the Holy Cross, Worcester, MA, November 3, 2021. 
+32. <b> Sel-reciprocal polynomials and reversed Dickson polynomials </b>, Rose-Hulman Institute of Technology, Terre Haute, IN, May 6, 2021. 
+33. . <b> Self-reciprocal polynomials and Zumkeller numbers </b>, Amherst College, Amherst, MA, March 4, 2019. 
+34. <b> Fibonacci permutation polynomials </b>, Math Club, California State University, Northridge, CA, March, March 9, 2018.
+35. <b> Reversed Dickson permutation polynomials </b>, Algebra, Number Theory, and Discrete Mathematics Seminar, California State University, Northridge, CA, March 7, 2018. 
+36. <b> Reversed Dickson permutation polynomials over finite fields </b>, Algebra, Number Theory, and Combinatorics Seminar, Claremont Center for the Mathematical Sciences, Claremont, CA, March 6, 2018.
+37. <b> Self-reciprocal polynomials arising from reversed Dickson polynomials </b>, Special Session on Polynomials in Enumerative, Algebraic, and Geometric Combinatorics, AMS Sectional Meeting, State University of New York at Buffalo, Buffalo, NY, September 16 - 17, 2017. 
+38. <b> Reversed Dickson polynomials of the (k+1)-th kind over finite fields, II </b>, Special Session on Numbers, Functions, Transcendence, and Geometry, AMS Sectional Meeting, University of North Texas, Denton, TX, September 9 - 10, 2017.  
+39. <code style="color: blue">(invited)</code> <b> Reversed Dickson polynomials of the (k+1)-th kind over finite fields </b>, Special Session on Finite Fields and their Applications, AMS Sectional Meeting, Hunter College, CUNY, New York, NY, May 6 - 7, 2017. 
+40. <b> A generalization of the reversed Dickson polynomials over finite fields </b>, Discrete Mathematics Seminar, University of South Florida, March 6, 2017. 
+41. <code style="color: blue">(invited)</code> <b> Permutation polynomials, self-reciprocal polynomials, and their role in coding theory </b>, Northeastern University, December 1, 2016. (Chalkboard presentation)
+42. <code style="color: blue">(invited)</code> <b> Reversed Dickson polynomials of the third kind </b>, 47th Southeastern International Conference on Combinatorics, Graph Theory & Computing, March 7-11, 2016. 
+43. <code style="color: blue">(invited)</code> <b> From r-linearized polynomial equations to r<sup>m</sup>-linearized polynomial equations </b>, Fq12: The 12th International Conference on Finite Fields and Their Applications, Saratoga Springs, NY, July 13-17, 2015. 
+44. <b> New classes of permutation polynomials over finite fields defined by functional equations </b>, Joint Mathematics Meeting , San Diego, Jan 9 - 12, 2013. 
+45. <b> A New Approach to Permutation Polynomials over Finite Fields </b>, Discrete Mathematics Seminar, University of South Florida, November 19, 2012.
+46. <code style="color: blue">(invited)</code> <b> Permutation Polynomials over Finite Fields defined by functional equations </b>, AMS Sectional Meeting, University of South Florida , March 10-11, 2012. 
+47. <b> A Matrix form of the Jacobi-Trudi Identity </b>, Discrete Mathematics Seminar, University of South Florida, February 8, 2010.
 
 ## Conference Organization
 
@@ -147,7 +149,9 @@ Haoming Wu<sup>&#42;</sup> (College of the Holy Cross, USA)
 
   I gratefully acknowledge financial support to the session on finite fields and their applications from the Journal of Number Theory (Elsevier).
 
-* Co-organizer of the special session on quandles and quandle rings at Spring Western Virtual AMS Sectional Meeting, April 3 - 4, 2027. 
+* Co-organizer of the special session on quandles and quandle rings at Spring Western Virtual AMS Sectional Meeting, April 3 - 4, 2027.
+
+* Organizer of the special session on undergraduate research in mathematics at AMS Sectional Meeting at the University of Notre Dame, March 18 - 19, 2028.
 
 ## Research Visits and Workshops 
 
@@ -162,11 +166,17 @@ Haoming Wu<sup>&#42;</sup> (College of the Holy Cross, USA)
 
 ## Upcoming Conferences and Workshops 
 
-* Special Session on Algebraic Methods in Graph Theory and Applications, Joint Mathematics Meetings, Chicago, January 12 - 15, 2027. 
+* Special Session on Algebraic Methods in Graph Theory and Applications, Joint Mathematics Meetings, Chicago, January 12 - 15, 2027.
 
-* Spring Western Virtual AMS Sectional Meeting, April 3 - 4, 2027. 
+* Applied Algebra Days, February 25 - 26, 2027, USF Cryptography Center, Tampa, FL.
 
-* 17th International Conference on Finite Fields and their Applications Fq17, June 14 - 18, 2027, University College Dublin, Ireland. 
+* Spring Western Virtual AMS Sectional Meeting, April 3 - 4, 2027.
+
+* Workshop on Finite Fields and Applications, Universidade Federal de Santa Catarina, Florianopolis, SC, Brazil, May 17 - 21 2027. (TBD)
+
+* 17th International Conference on Finite Fields and their Applications Fq17, June 14 - 18, 2027, University College Dublin, Ireland.
+
+* AMS Sectional Meeting at the University of Notre Dame, March 18 - 19, 2028.
 
 ## Teaching Experience 
 
@@ -181,7 +191,9 @@ Haoming Wu<sup>&#42;</sup> (College of the Holy Cross, USA)
 7. Introductory Statistics STAT 200
 8. Research in Mathematics MATH 361
 9. Topics in Operations Research - Independent Study
-10. Topics in Coding Theory - Independent Study (Winter 2027) 
+10. Topics in Coding Theory - Independent Study (Winter 2027)
+11. Groups, Rings and Fields I MATH 391 (Winter 2027)
+12. Groups, Rings and Fields II MATH 391 (Spring 2027) 
                    
                     
 #### College of the Holy Cross, Worcester, Massachusetts, USA                                                                             
@@ -422,6 +434,8 @@ I was the mathematics advisor for two undergraduate projects in Engineering Calc
 * Tangencies of the Efficient Frontier and Individual Utility
 
 ## Research Grants,Travel Grants and Stipends
+
+ * Conference Travel Award from Eleanor Zweifel and Anne Zweifel Taylor Fund - Knox College 2026/2027. 
 
  * Conference Travel Award from Eleanor Zweifel and Anne Zweifel Taylor Fund - Knox College 2025/2026. 
 
