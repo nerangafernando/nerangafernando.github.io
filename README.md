@@ -612,12 +612,12 @@ I have been a reviewer for Mathematical Reviews since 2017.
 #### Fall 2026
 
 <figure>
-  <img src="images/MATH185F26.jpg" width="500" alt="Description for screen readers">
+  <img src="images/MATH185F26.jpeg" width="500" alt="Description for screen readers">
   <figcaption> Introduction to Linear Algebra </figcaption>
 </figure> 
 
 <figure>
-  <img src="images/MATH145F26.jpg" width="500" alt="Description for screen readers">
+  <img src="images/MATH145F26.jpeg" width="500" alt="Description for screen readers">
   <figcaption> Calculus 1 </figcaption>
 </figure> 
 
